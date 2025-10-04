@@ -1,0 +1,70 @@
+@font-face {
+    font-family: hey;
+    src: url(./sf-pro-display_bold.woff2);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    color: white;
+}
+.main{
+    height: 100%;
+    width: 100%;
+    background-image: url(./hero_iphone_17_pro__bknyzxfk2agi_mediumtall.jpg);
+    background-size: cover;
+    background-position: center;
+}
+nav{
+    height: 7vh;
+    width: 100%;
+    background-color: rgb(23, 22, 22);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+nav a{
+    font-size: 10px;
+    color: white;
+    text-decoration: none;
+}
+.contaner{
+    padding: 20px;
+}
+h3{
+    font-size: 30px;
+    text-align: center;
+}
+h5{
+    font-size: 20px;
+    text-align: center;
+}
+.buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+}
+#btn1{
+    padding: 15px;
+    border-radius: 20px;
+    border: none;
+    background-color: royalblue;
+}
+#btn2{
+    padding: 15px;
+    border-radius: 20px;
+    border: none;
+}
+#btn2:hover{
+    background-color: royalblue;
+}
+
